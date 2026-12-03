@@ -1,12 +1,5 @@
 # PassPal: project guide
 
-## The owner
-A computer science student and beginner developer, often working from a phone, on free tiers with a very small budget.
-- Explain plans in plain language, in small steps; define jargon once.
-- Prefer the cheapest option that works. Ask before anything that costs money, deletes data or changes a live service.
-- Test before saying something works.
-- The owner has two other unrelated projects on the same Supabase account. Do not touch them.
-
 ## What it is
 A PWA (installable website, not an app-store app) for Nigerian university students: CBT quizzes generated only from the student's notes, essay questions marked against a marking guide, Kiki chat (the parrot mascot), My library (private, with original PDFs/photos, offline, shareable with buddies) plus a School library run by class reps, study buddies (friends, streaks, cheers), a tutor marketplace (status only, no payments yet), and a game layer (streaks, XP, daily goal, badges).
 

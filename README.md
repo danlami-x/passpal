@@ -56,4 +56,4 @@ Next.js and React, Supabase (database, sign-in and file storage, with row-level 
 
 PassPal is live and in active development. Coming next: payments for tutor sessions.
 
-<sub>For developers: setup and running notes are in [docs/SETUP.md](docs/SETUP.md). Made by Musa Zerubbabel.</sub>
+<sub>For developers: setup and running notes are in [docs/SETUP.md](docs/SETUP.md).</sub>

@@ -1,6 +1,6 @@
 # PassPal: setup and running notes
 
-For whoever runs or develops PassPal. (The project overview is in the [README](../README.md); detailed technical notes are in [CLAUDE.md](../CLAUDE.md).)
+For whoever runs or develops PassPal. (The project overview is in the [README](../README.md)https://github.com/danlami-x)
 
 ## Where things stand
 
